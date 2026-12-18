@@ -100,20 +100,33 @@ RecordRight includes a web app manifest and service worker support. The app is m
 
 ### Languages
 
-Static dictionaries support the app's localization pattern:
+RecordRight ships static, pre-written dictionaries for seven interface languages:
 
 - English
 - Yorùbá
 - Hausa
-
-Locale dictionaries and infrastructure also exist for:
-
 - Nupe
 - Baatonum/Bariba
 - Bokobaru
 - Fulfulde
 
-The additional four locales are **draft or placeholder content** and are currently hidden from the language selector until fluent-speaker review is complete. No runtime AI translation is used. The matching engine still processes the user's data deterministically regardless of language.
+Users can change between all seven languages from the initial language screen or the globe menu in the app header. Language switching updates labels, help text, report explanations, fix-plan wording, disabled-state messages, export text, and the disclaimer. No English fallback is generated at runtime.
+
+The translations are stored as plain JSON dictionaries with the ISO 639-3 locale codes:
+
+| Language | Locale code | Dictionary |
+|---|---|---|
+| English | `en` | `lib/i18n/en.json` |
+| Yorùbá | `yo` | `lib/i18n/yo.json` |
+| Hausa | `ha` | `lib/i18n/ha.json` |
+| Nupe | `nup` | `lib/i18n/nup.json` |
+| Baatonum/Bariba | `bba` | `lib/i18n/bba.json` |
+| Bokobaru | `bus` | `lib/i18n/bus.json` |
+| Fulfulde | `ful` | `lib/i18n/ful.json` |
+
+The dictionaries are compiled into the application bundle. No runtime translation API or LLM call is used. Every locale has matching JSON keys and placeholder values, and localization tests check key, placeholder, and reason-code coverage.
+
+Nupe, Baatonum/Bariba, Bokobaru, and Fulfulde have been added to the implemented localization system. Their wording is still subject to final fluent-speaker review and may contain draft or conservative wording. The Nupe, Baatonum/Bariba, and Bokobaru metadata identifies this status inside the dictionaries. The matching engine remains deterministic and independent of the selected language.
 
 ---
 
@@ -266,7 +279,7 @@ Then open `http://localhost:3000`.
 
 1. Open the app.
 2. Read and accept the privacy/consent screen.
-3. Choose English, Yorùbá, or Hausa.
+3. Choose any of the seven available languages.
 4. Add at least two documents.
 5. Enter only fictional names and dates during testing or demonstrations.
 6. Select a document type and enter the printed name and date of birth.
@@ -329,8 +342,7 @@ Automated tests verify the code, but they do not verify every real-world languag
 
 Before a production or public demonstration release:
 
-- Nigerian and local language copy should be reviewed by fluent native speakers.
-- Nupe, Baatonum/Bariba, Bokobaru, and Fulfulde dictionaries should replace or confirm the draft content.
+- The implemented Nupe, Baatonum/Bariba, Bokobaru, and Fulfulde copy should receive fluent-speaker review before public or production release.
 - Office, fee, timeline, and prerequisite guidance should be checked against current official sources.
 - Real-world users should test the flow on low-end Android devices and slow networks.
 - A privacy review should confirm that no names, dates, or document identifiers reach logs or analytics.
