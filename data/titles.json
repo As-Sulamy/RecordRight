@@ -1,0 +1,19 @@
+{
+  "_comment": "Words ignored at the START of a name before comparing (PRD §10). Case and trailing dots don't matter. Edit by hand.",
+  "titles": [
+    "Mr",
+    "Mrs",
+    "Miss",
+    "Ms",
+    "Master",
+    "Alhaji",
+    "Alhaja",
+    "Hajia",
+    "Hajiya",
+    "Chief",
+    "Dr",
+    "Prof",
+    "Engr",
+    "Barr"
+  ]
+}

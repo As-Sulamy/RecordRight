@@ -1,0 +1,199 @@
+{
+  "_meta": {
+    "language": "Nupe",
+    "status": "Very low-confidence AI draft with speculative code-mixed phrasing; not a verified Nupe translation. Do not use publicly before fluent-speaker rewrite and review.",
+    "reviewedBy": null,
+    "lowConfidence": {
+      "*": "Every user-facing string requires a fluent Nupe speaker to rewrite and review; current wording may not be natural or correct."
+    }
+  },
+  "langCode": "nup",
+  "tagline": "Egi e nɛ̀ a báá ràá.",
+  "disclaimer": "Ènɛ̀ á kó ènɛ̀ check, kó legal advice bàá. È yɔ́ɔ́ è office ènɛ̀.",
+  "header": {
+    "changeLanguage": "Èdɛ̀ è yàá",
+    "startOver": "À gáá fù",
+    "back": "À gáá",
+    "startOverPrompt": "Ènɛ̀ bàá è clear, a gáá fù?",
+    "keep": "È sìí",
+    "clear": "È clear"
+  },
+  "languages": {
+    "en": { "name": "English", "blurb": "Ènɛ̀ English è check." },
+    "yo": { "name": "Yorùbá", "blurb": "Ènɛ̀ Yorùbá è check." },
+    "ha": { "name": "Hausa", "blurb": "Ènɛ̀ Hausa è check." },
+    "nup": { "name": "Nupe", "blurb": "Ènɛ̀ Nupe è check." },
+    "bba": { "name": "Baatonum (Bariba)", "blurb": "Ènɛ̀ Baatonum è check." },
+    "bus": { "name": "Bokobaru", "blurb": "Ènɛ̀ Bokobaru è check." },
+    "ful": { "name": "Fulfulde", "blurb": "Ènɛ̀ Fulfulde è check." }
+  },
+  "consent": {
+    "explainer": "Ènɛ̀ á ènɛ̀ nɛ̀ è yìnɛ̀ kó birth date è báá è document bàá. NIN, BVN kó ID number á báá.",
+    "privacyTitle": "Privacy è phone ènɛ̀",
+    "privacyPoints": [
+      "Account kó sign up á báá.",
+      "Tab è close ènɛ̀, è save á báá.",
+      "Ènɛ̀ á official kó legal advice bàá."
+    ],
+    "agree": "Ènɛ̀ á, è agree",
+    "continue": "È continue"
+  },
+  "language": {
+    "title": "Èdɛ̀ è choose",
+    "hint": "Globe icon è top ènɛ̀, èdɛ̀ è change."
+  },
+  "entry": {
+    "title": "Documents è add (2–8)",
+    "count": "{n} of 8",
+    "documentN": "Document {n}",
+    "docType": "Document type",
+    "fullName": "Full name",
+    "fullNameHint": "Document ènɛ̀ è print nɛ̀",
+    "nameHasDigits": "Name è number á báá. ID number ènɛ̀ bàá.",
+    "nameNoLetters": "Name è letters è write, document è print nɛ̀.",
+    "dob": "Date of birth",
+    "day": "Day",
+    "month": "Month",
+    "year": "Year",
+    "dayPlaceholder": "DD",
+    "yearPlaceholder": "YYYY",
+    "monthPlaceholder": "Month",
+    "invalidDate": "Date ènɛ̀ á báá.",
+    "remove": "{label} è remove",
+    "addAnother": "Document ènɛ̀ add",
+    "deadlineToggle": "Ènɛ̀ kó? (optional)",
+    "deadlineHelp": "Ènɛ̀ è prepare nɛ̀, è choose. È step è urgent nɛ̀ yàá.",
+    "deadlineDate": "Deadline date (optional)",
+    "deadlineDateHelp": "Date è add è countdown kó calendar reminder è see.",
+    "invalidDeadline": "Date ènɛ̀ è yàá á bàá. Calendar è choose kó è leave.",
+    "check": "Check",
+    "needTwo": "Documents 2 è add, full name kó date of birth ènɛ̀",
+    "finishDoc": "{label} è finish kó remove"
+  },
+  "checking": "Documents è check…",
+  "error": {
+    "title": "Ènɛ̀ è yàá",
+    "body": "Ènɛ̀ ènɛ̀ è save kó send á báá. È gáá fù.",
+    "retry": "È gáá fù"
+  },
+  "docTypes": {
+    "BIRTH_CERTIFICATE": "Birth certificate",
+    "SCHOOL_TESTIMONIAL": "School testimonial",
+    "WAEC_NECO": "WAEC / NECO",
+    "JAMB": "JAMB",
+    "NIN": "NIN Slip / Card",
+    "BVN": "BVN",
+    "PASSPORT": "Passport",
+    "UNIVERSITY_RECORD": "University record",
+    "OTHER": "Ènɛ̀ ènɛ̀"
+  },
+  "issuers": {
+    "BIRTH_CERTIFICATE": "National Population Commission (NPC)",
+    "SCHOOL_TESTIMONIAL": "School è document ènɛ̀",
+    "WAEC_NECO": "WAEC kó NECO",
+    "JAMB": "Joint Admissions and Matriculation Board (JAMB)",
+    "NIN": "National Identity Management Commission (NIMC)",
+    "BVN": "Bank ènɛ̀",
+    "PASSPORT": "Nigeria Immigration Service (NIS)",
+    "UNIVERSITY_RECORD": "University kó polytechnic registry"
+  },
+  "deadlineReasons": {
+    "NYSC": "NYSC",
+    "SCHOLARSHIP": "Scholarship",
+    "PASSPORT": "Passport",
+    "JOB": "Job",
+    "OTHER": "Ènɛ̀ ènɛ̀"
+  },
+  "months": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"],
+  "status": { "MATCH": "È BÁÁ", "REVIEW": "È CHECK", "MISMATCH": "È YÀÁ" },
+  "reasons": {
+    "EXACT_MATCH": "Name è match è báá.",
+    "TITLE_IGNORED": "Mr kó Alhaji ènɛ̀ è remove, name è match.",
+    "DIACRITIC_IGNORED": "Mark è remove ènɛ̀, name è match.",
+    "HYPHEN_AS_SPACE": "Hyphen è space nɛ̀ è read.",
+    "SPELLING_VARIANT": "Ènɛ̀ è spelling è yàá nɛ̀ è same name. Official system è reject bàá.",
+    "NAME_ORDER_DIFFERENT": "Names è same, order è yàá.",
+    "EXTRA_OR_MISSING_NAME": "Document ènɛ̀ è name ènɛ̀ è báá.",
+    "INITIAL_VS_FULL_NAME": "Document ènɛ̀ initial, ènɛ̀ full name.",
+    "ONE_LETTER_DIFFERENCE": "Letter ènɛ̀ è yàá.",
+    "SPACING_VARIANT": "Letters è same, space è yàá.",
+    "DIFFERENT_SURNAME_OR_GIVEN_NAME": "Names è yàá.",
+    "DOB_EXACT_MATCH": "Dates è birth è match.",
+    "DOB_DAY_MONTH_SWAPPED": "Day kó month è switch.",
+    "DOB_DIGIT_SWAP": "Digits ènɛ̀ è switch.",
+    "DOB_YEAR_DIFFERENT": "Year è yàá.",
+    "DOB_DAY_OR_MONTH_DIFFERENT": "Day kó month è yàá.",
+    "DOB_INVALID": "Date ènɛ̀ á báá."
+  },
+  "report": {
+    "title": "Report ènɛ̀",
+    "compared": {
+      "one": "{pairs} document pair è {records} documents",
+      "other": "{pairs} document pairs è {records} documents"
+    },
+    "summaryAgree": { "one": "{n} è match", "other": "{n} è match" },
+    "summaryReview": { "one": "{n} è review", "other": "{n} è review" },
+    "summaryMismatch": { "one": "{n} è mismatch", "other": "{n} è mismatch" },
+    "summaryJoiner": ", ",
+    "summaryDetail": "Fix plan è follow, document ènɛ̀ è first è see.",
+    "bothMatch": "Name kó date of birth è match.",
+    "seeFixPlan": "Fix plan è see",
+    "allClearTitle": "Names kó dates of birth è match",
+    "allClearBody": {
+      "one": "Documents ènɛ̀ è name kó date è match. Original documents è keep.",
+      "other": "Pairs {pairs} è name kó date è match. Original documents è keep."
+    },
+    "checkAnotherDeadline": "Deadline ènɛ̀ è check",
+    "editDocuments": "Documents è edit"
+  },
+  "plan": {
+    "title": "Fix plan ènɛ̀",
+    "suggestedOrder": "Suggested order — office è check.",
+    "anchorTitle": "Reference records",
+    "anchorHelp": "These è records ni a fi wé, kì í ṣe ẹ̀rí pé tọ̀nà.",
+    "change": "Change",
+    "chooseAnchor": "Which record è compare?",
+    "nameReference": "Name è compare",
+    "dateReference": "Date of birth è compare",
+    "conflictNotice": "Documents è yàá ènɛ̀ è check. A kò gidima gba èyí tó tọ̀nà — è confirm ènɛ̀ office kí è ṣe correction.",
+    "assumedNotice": "Kò sí record tó gba lórí {field}, nítorí náà è lo {docType}. Èyí jẹ́ assumption — è confirm.",
+    "noSteps": "Records á yàá è reference records bàá.",
+    "stepTitle": "{docType} è correct",
+    "why": "Why",
+    "urgent": "Most urgent {reason}",
+    "after": "Step {steps} è do after",
+    "whereToGo": "Where è go",
+    "confirmOffice": "Office è official website è check kó issuer è ask.",
+    "documentsToCarry": "Documents è carry",
+    "carryAnchor": "Original {docType} (record è compare)",
+    "carryRecord": "{docType} ènɛ̀",
+    "confirmList": "Office è ask if other thing è need.",
+    "feeTimeline": "Fee kó time",
+    "confirmFee": "Fee kó time office è confirm.",
+    "lastVerified": "Last verified: {date}",
+    "tiers": {
+      "LEGAL_FOUNDATION": "Earliest record",
+      "PRIMARY_ANCHOR": "Main ID record",
+      "DOWNSTREAM": "Other record è follow",
+      "FINAL_DESTINATION": "Usually update last"
+    },
+    "countdownFuture": {
+      "one": "{days} day before {reason} deadline",
+      "other": "{days} days before {reason} deadline"
+    },
+    "countdownToday": "{reason} deadline è today",
+    "countdownPassed": "{reason} deadline è pass",
+    "copy": "Copy as text",
+    "copied": "Copied! Paste anywhere.",
+    "copyFallback": "Copy á báá. Select text è copy.",
+    "share": "Share",
+    "print": "Print / Save PDF",
+    "addToCalendar": "Calendar è add",
+    "startOver": "Start over",
+    "icsSummary": "RecordRight: {reason} deadline",
+    "icsDescription": "RecordRight fix plan è deadline before è check.",
+    "textHeader": "RecordRight report",
+    "textPlanHeader": "Fix plan",
+    "textAnchor": "reference record"
+  }
+}

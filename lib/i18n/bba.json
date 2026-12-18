@@ -1,0 +1,199 @@
+{
+  "_meta": {
+    "language": "Baatonum (Bariba)",
+    "status": "Very low-confidence code-mixed AI draft; not a verified Baatonum translation. Do not use publicly before fluent-speaker rewrite and review.",
+    "reviewedBy": null,
+    "lowConfidence": {
+      "*": "Every user-facing string requires a fluent Baatonum speaker to rewrite and review; current wording may not be natural or correct."
+    }
+  },
+  "langCode": "bba",
+  "tagline": "Baatonum: e fix it before e block.",
+  "disclaimer": "Ɖum ko checking tool, e official or legal advice ba. Confirm e issuing office.",
+  "header": {
+    "changeLanguage": "Change language",
+    "startOver": "Start over",
+    "back": "Back",
+    "startOverPrompt": "Clear everything and start over?",
+    "keep": "Keep",
+    "clear": "Clear"
+  },
+  "languages": {
+    "en": { "name": "English", "blurb": "Baatonum: English records check" },
+    "yo": { "name": "Yorùbá", "blurb": "Baatonum: Yorùbá records check" },
+    "ha": { "name": "Hausa", "blurb": "Baatonum: Hausa records check" },
+    "nup": { "name": "Nupe", "blurb": "Baatonum: Nupe records check" },
+    "bba": { "name": "Baatonum (Bariba)", "blurb": "Baatonum records check" },
+    "bus": { "name": "Bokobaru", "blurb": "Baatonum: Bokobaru records check" },
+    "ful": { "name": "Fulfulde", "blurb": "Baatonum: Fulfulde records check" }
+  },
+  "consent": {
+    "explainer": "Check so innde maa e birth date nanndi e documents maa. We no ask NIN, BVN or any ID number.",
+    "privacyTitle": "Privacy maa remain on phone maa",
+    "privacyPoints": [
+      "No account or sign-up needed.",
+      "Nothing stored after tab maa close.",
+      "This na checking tool; no official or legal advice."
+    ],
+    "agree": "I understand and agree",
+    "continue": "Continue"
+  },
+  "language": {
+    "title": "Choose language maa",
+    "hint": "You can change language anytime with globe icon at top."
+  },
+  "entry": {
+    "title": "Add documents maa (2–8)",
+    "count": "{n} of 8",
+    "documentN": "Document {n}",
+    "docType": "Document type",
+    "fullName": "Full name",
+    "fullNameHint": "Write exactly as printed",
+    "nameHasDigits": "Names no contain numbers. No enter ID number here.",
+    "nameNoLetters": "Write name with letters, exactly as printed.",
+    "dob": "Date of birth",
+    "day": "Day",
+    "month": "Month",
+    "year": "Year",
+    "dayPlaceholder": "DD",
+    "yearPlaceholder": "YYYY",
+    "monthPlaceholder": "Month",
+    "invalidDate": "That date no exist",
+    "remove": "Remove {label}",
+    "addAnother": "Add another document",
+    "deadlineToggle": "What this for? (optional)",
+    "deadlineHelp": "Choose what you prepare for. This changes which step we show as urgent.",
+    "deadlineDate": "Deadline date (optional)",
+    "deadlineDateHelp": "Add date to see countdown and save calendar reminder.",
+    "invalidDeadline": "Date no look right. Choose from calendar or leave empty.",
+    "check": "Check",
+    "needTwo": "Add at least 2 documents with full name and date of birth",
+    "finishDoc": "Finish or remove {label}"
+  },
+  "checking": "Checking documents maa…",
+  "error": {
+    "title": "Something went wrong",
+    "body": "Nothing you enter was saved or sent anywhere. Please start again.",
+    "retry": "Start again"
+  },
+  "docTypes": {
+    "BIRTH_CERTIFICATE": "Birth Certificate",
+    "SCHOOL_TESTIMONIAL": "School Testimonial",
+    "WAEC_NECO": "WAEC / NECO",
+    "JAMB": "JAMB",
+    "NIN": "NIN Slip / Card",
+    "BVN": "BVN",
+    "PASSPORT": "Passport",
+    "UNIVERSITY_RECORD": "University Record",
+    "OTHER": "Other document"
+  },
+  "issuers": {
+    "BIRTH_CERTIFICATE": "National Population Commission (NPC)",
+    "SCHOOL_TESTIMONIAL": "The school that issue it",
+    "WAEC_NECO": "WAEC or NECO",
+    "JAMB": "Joint Admissions and Matriculation Board (JAMB)",
+    "NIN": "National Identity Management Commission (NIMC)",
+    "BVN": "Bank maa",
+    "PASSPORT": "Nigeria Immigration Service (NIS)",
+    "UNIVERSITY_RECORD": "University or polytechnic registry"
+  },
+  "deadlineReasons": {
+    "NYSC": "NYSC",
+    "SCHOLARSHIP": "Scholarship",
+    "PASSPORT": "Passport",
+    "JOB": "Job",
+    "OTHER": "Other purpose"
+  },
+  "months": ["Janvier", "Fevrier", "Mars", "Avril", "Mai", "Juin", "Juillet", "Aout", "Septembre", "Octobre", "Novembre", "Decembre"],
+  "status": { "MATCH": "MATCH", "REVIEW": "REVIEW", "MISMATCH": "MISMATCH" },
+  "reasons": {
+    "EXACT_MATCH": "Names nanndi exactly.",
+    "TITLE_IGNORED": "Names nanndi when titles like Mr or Alhaji are left out.",
+    "DIACRITIC_IGNORED": "Names nanndi when accent marks are left out.",
+    "HYPHEN_AS_SPACE": "Names nanndi when hyphen is read as space.",
+    "SPELLING_VARIANT": "These look like spellings of same name. Official system may still reject them.",
+    "NAME_ORDER_DIFFERENT": "Same names appear in different order.",
+    "EXTRA_OR_MISSING_NAME": "One document has a name the other does not have.",
+    "INITIAL_VS_FULL_NAME": "One record uses initial where other has full name.",
+    "ONE_LETTER_DIFFERENCE": "Names differ by one letter.",
+    "SPACING_VARIANT": "Same letters, but spacing is different.",
+    "DIFFERENT_SURNAME_OR_GIVEN_NAME": "Names are different.",
+    "DOB_EXACT_MATCH": "Dates of birth nanndi.",
+    "DOB_DAY_MONTH_SWAPPED": "Day and month of birth look swapped.",
+    "DOB_DIGIT_SWAP": "Two digits in date of birth look swapped.",
+    "DOB_YEAR_DIFFERENT": "Year of birth is different.",
+    "DOB_DAY_OR_MONTH_DIFFERENT": "Day or month of birth is different.",
+    "DOB_INVALID": "That date no exist."
+  },
+  "report": {
+    "title": "Report maa",
+    "compared": {
+      "one": "{pairs} document pair compared across {records} records",
+      "other": "{pairs} document pairs compared across {records} records"
+    },
+    "summaryAgree": { "one": "{n} pair agrees", "other": "{n} pairs agree" },
+    "summaryReview": { "one": "{n} needs review", "other": "{n} need review" },
+    "summaryMismatch": { "one": "{n} mismatch", "other": "{n} mismatches" },
+    "summaryJoiner": ", ",
+    "summaryDetail": "Follow fix plan to see which record to correct first.",
+    "bothMatch": "Name and date of birth match.",
+    "seeFixPlan": "See fix plan maa",
+    "allClearTitle": "Names and dates of birth match",
+    "allClearBody": {
+      "one": "Both records match on name and date of birth. Keep originals if an office asks to see them.",
+      "other": "All {pairs} pairs match on name and date of birth. Keep originals if an office asks to see them."
+    },
+    "checkAnotherDeadline": "Check another deadline",
+    "editDocuments": "Edit documents"
+  },
+  "plan": {
+    "title": "Fix plan maa",
+    "suggestedOrder": "Suggested order — confirm e each office.",
+    "anchorTitle": "Reference records maa",
+    "anchorHelp": "These records maa a fi compare, kì í ṣe proof pé correct.",
+    "change": "Change",
+    "chooseAnchor": "Which record maa compare?",
+    "nameReference": "Name maa compare",
+    "dateReference": "Date of birth maa compare",
+    "conflictNotice": "Documents maa disagree ènɛ̀. A kò know èyí tó correct — confirm maa office kí è change.",
+    "assumedNotice": "Kò sí record tó agree lórí {field}, a lo {docType}. Èyí jẹ́ assumption — confirm.",
+    "noSteps": "No records differ from reference records maa.",
+    "stepTitle": "Correct {docType} maa",
+    "why": "Why",
+    "urgent": "Most urgent for {reason}",
+    "after": "Do this after step {steps}",
+    "whereToGo": "Where to go",
+    "confirmOffice": "Confirm office on official website or ask issuer.",
+    "documentsToCarry": "Documents to carry",
+    "carryAnchor": "Original {docType} maa (record maa compare)",
+    "carryRecord": "{docType} maa",
+    "confirmList": "Ask office if anything else is needed.",
+    "feeTimeline": "Fee & timeline",
+    "confirmFee": "Confirm fee and time at office.",
+    "lastVerified": "Last verified: {date}",
+    "tiers": {
+      "LEGAL_FOUNDATION": "Earliest record",
+      "PRIMARY_ANCHOR": "Main ID record",
+      "DOWNSTREAM": "Copies other records",
+      "FINAL_DESTINATION": "Usually updated last"
+    },
+    "countdownFuture": {
+      "one": "{days} day until {reason} deadline",
+      "other": "{days} days until {reason} deadline"
+    },
+    "countdownToday": "{reason} deadline is today",
+    "countdownPassed": "{reason} deadline has passed",
+    "copy": "Copy as text",
+    "copied": "Copied! Paste where needed.",
+    "copyFallback": "Copy is not available. Select text below and copy it.",
+    "share": "Share",
+    "print": "Print / Save as PDF",
+    "addToCalendar": "Add to calendar",
+    "startOver": "Start over",
+    "icsSummary": "RecordRight: {reason} deadline",
+    "icsDescription": "Check RecordRight fix plan before this deadline.",
+    "textHeader": "RecordRight report",
+    "textPlanHeader": "Fix plan",
+    "textAnchor": "reference record"
+  }
+}

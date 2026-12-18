@@ -1,0 +1,197 @@
+{
+  "_meta": {
+    "language": "English",
+    "status": "Source language.",
+    "reviewedBy": null,
+    "lowConfidence": {}
+  },
+  "langCode": "en",
+  "tagline": "Fix it before it blocks you.",
+  "disclaimer": "This is a checking tool, not official or legal advice. Confirm with the issuing office.",
+  "header": {
+    "changeLanguage": "Change language",
+    "startOver": "Start over",
+    "back": "Back",
+    "startOverPrompt": "Clear everything and start over?",
+    "keep": "Keep",
+    "clear": "Clear"
+  },
+  "languages": {
+    "en": { "name": "English", "blurb": "Check your records in plain English" },
+    "yo": { "name": "Yorùbá", "blurb": "Check your records in Yorùbá" },
+    "ha": { "name": "Hausa", "blurb": "Check your records in Hausa" },
+    "nup": { "name": "Nupe", "blurb": "Check your records in Nupe" },
+    "bba": { "name": "Baatonum (Bariba)", "blurb": "Check your records in Baatonum" },
+    "bus": { "name": "Bokobaru", "blurb": "Check your records in Bokobaru" },
+    "ful": { "name": "Fulfulde", "blurb": "Check your records in Fulfulde" }
+  },
+  "consent": {
+    "explainer": "Check if your name and date of birth match across your documents, in under 3 minutes. We never ask for your NIN, BVN or any ID number.",
+    "privacyTitle": "Your privacy stays on your phone",
+    "privacyPoints": [
+      "No account or sign-up required.",
+      "Nothing is stored after you close this tab.",
+      "This is a checking tool, not official or legal advice."
+    ],
+    "agree": "I understand and agree",
+    "continue": "Continue"
+  },
+  "language": {
+    "title": "Choose your language",
+    "hint": "You can change your language anytime using the globe icon at the top."
+  },
+  "entry": {
+    "title": "Add your documents (2–8)",
+    "count": "{n} of 8",
+    "documentN": "Document {n}",
+    "docType": "Document type",
+    "fullName": "Full name",
+    "fullNameHint": "Enter exactly as printed",
+    "nameHasDigits": "Names don't contain numbers. Don't enter an ID number here.",
+    "nameNoLetters": "Enter the name in letters, exactly as printed.",
+    "dob": "Date of birth",
+    "day": "Day",
+    "month": "Month",
+    "year": "Year",
+    "dayPlaceholder": "DD",
+    "yearPlaceholder": "YYYY",
+    "monthPlaceholder": "Month",
+    "invalidDate": "That date doesn't exist",
+    "remove": "Remove {label}",
+    "addAnother": "Add another document",
+    "deadlineToggle": "What's this for? (optional)",
+    "deadlineHelp": "Pick what you're preparing for. It changes which step we flag as most urgent.",
+    "deadlineDate": "Deadline date (optional)",
+    "deadlineDateHelp": "Add a date to see a countdown and save a calendar reminder.",
+    "invalidDeadline": "That date doesn't look right. Pick it from the calendar, or leave it empty.",
+    "check": "Check",
+    "needTwo": "Add at least 2 documents with a full name and date of birth",
+    "finishDoc": "Finish or remove {label}"
+  },
+  "checking": "Checking your documents…",
+  "error": {
+    "title": "Something went wrong",
+    "body": "Nothing you entered was saved or sent anywhere. Please start again.",
+    "retry": "Start again"
+  },
+  "docTypes": {
+    "BIRTH_CERTIFICATE": "Birth Certificate",
+    "SCHOOL_TESTIMONIAL": "School Testimonial",
+    "WAEC_NECO": "WAEC / NECO",
+    "JAMB": "JAMB",
+    "NIN": "NIN Slip / Card",
+    "BVN": "BVN",
+    "PASSPORT": "Passport",
+    "UNIVERSITY_RECORD": "University Record",
+    "OTHER": "Other"
+  },
+  "issuers": {
+    "BIRTH_CERTIFICATE": "National Population Commission (NPC)",
+    "SCHOOL_TESTIMONIAL": "The school that issued it",
+    "WAEC_NECO": "WAEC or NECO",
+    "JAMB": "Joint Admissions and Matriculation Board (JAMB)",
+    "NIN": "National Identity Management Commission (NIMC)",
+    "BVN": "Your bank",
+    "PASSPORT": "Nigeria Immigration Service (NIS)",
+    "UNIVERSITY_RECORD": "Your university or polytechnic registry"
+  },
+  "deadlineReasons": {
+    "NYSC": "NYSC",
+    "SCHOLARSHIP": "Scholarship",
+    "PASSPORT": "Passport",
+    "JOB": "Job",
+    "OTHER": "Other"
+  },
+  "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  "status": { "MATCH": "MATCH", "REVIEW": "REVIEW", "MISMATCH": "MISMATCH" },
+  "reasons": {
+    "EXACT_MATCH": "The names match exactly.",
+    "TITLE_IGNORED": "The names match once titles like Mr or Alhaji are left out.",
+    "DIACRITIC_IGNORED": "The names match once accent marks are left out.",
+    "HYPHEN_AS_SPACE": "The names match once hyphens are read as spaces.",
+    "SPELLING_VARIANT": "These look like different spellings of the same name. An official system may still reject them.",
+    "NAME_ORDER_DIFFERENT": "The same names appear in a different order.",
+    "EXTRA_OR_MISSING_NAME": "One record has a name that the other doesn't.",
+    "INITIAL_VS_FULL_NAME": "One record uses an initial where the other has the full name.",
+    "ONE_LETTER_DIFFERENCE": "The names differ by one letter.",
+    "SPACING_VARIANT": "The names have the same letters but are spaced differently.",
+    "DIFFERENT_SURNAME_OR_GIVEN_NAME": "The names are different.",
+    "DOB_EXACT_MATCH": "The dates of birth match.",
+    "DOB_DAY_MONTH_SWAPPED": "The day and month of birth look swapped.",
+    "DOB_DIGIT_SWAP": "Two digits in the date of birth look swapped.",
+    "DOB_YEAR_DIFFERENT": "The year of birth is different.",
+    "DOB_DAY_OR_MONTH_DIFFERENT": "The day or month of birth is different.",
+    "DOB_INVALID": "That date doesn't exist."
+  },
+  "report": {
+    "title": "Your report",
+    "compared": {
+      "one": "{pairs} document pair compared across {records} records",
+      "other": "{pairs} document pairs compared across {records} records"
+    },
+    "summaryAgree": { "one": "{n} pair agrees", "other": "{n} pairs agree" },
+    "summaryReview": { "one": "{n} needs review", "other": "{n} need review" },
+    "summaryMismatch": { "one": "{n} mismatch", "other": "{n} mismatches" },
+    "summaryJoiner": ", ",
+    "summaryDetail": "Follow the fix plan to see which record to correct first.",
+    "bothMatch": "The name and date of birth match.",
+    "seeFixPlan": "See your fix plan",
+    "allClearTitle": "Your names and dates of birth match",
+    "allClearBody": {
+      "one": "Both records match on name and date of birth. Keep your originals handy in case an office asks to see them.",
+      "other": "All {pairs} pairs match on name and date of birth. Keep your originals handy in case an office asks to see them."
+    },
+    "checkAnotherDeadline": "Check another deadline",
+    "editDocuments": "Edit documents"
+  },
+  "plan": {
+    "title": "Your fix plan",
+    "suggestedOrder": "Suggested order — confirm with each office.",
+    "anchorTitle": "Your reference records",
+    "anchorHelp": "These are the records you chose to compare against — not proof that they are correct.",
+    "change": "Change",
+    "chooseAnchor": "Which record should we compare with?",
+    "nameReference": "Name compared with",
+    "dateReference": "Date of birth compared with",
+    "conflictNotice": "Your documents disagree in different ways. We can't tell which details are right — confirm them with the issuing office before changing anything.",
+    "assumedNotice": "No records agree on the {field}, so we used {docType} as a starting point. This is an assumption — confirm it.",
+    "noSteps": "No records differ from your reference records.",
+    "stepTitle": "Correct your {docType}",
+    "why": "Why",
+    "urgent": "Most urgent for {reason}",
+    "after": "Do this after step {steps}",
+    "whereToGo": "Where to go",
+    "confirmOffice": "Confirm which office to visit on the official website or by asking the issuer.",
+    "documentsToCarry": "Documents to carry",
+    "carryAnchor": "Your original {docType} (the record we compared with)",
+    "carryRecord": "Your {docType}",
+    "confirmList": "Ask the office if you need anything else.",
+    "feeTimeline": "Fee & timeline",
+    "confirmFee": "Confirm the fee and how long it takes at the office.",
+    "lastVerified": "Last verified: {date}",
+    "tiers": {
+      "LEGAL_FOUNDATION": "Earliest record",
+      "PRIMARY_ANCHOR": "Main ID record",
+      "DOWNSTREAM": "Copies other records",
+      "FINAL_DESTINATION": "Usually updated last"
+    },
+    "countdownFuture": {
+      "one": "{days} day until your {reason} deadline",
+      "other": "{days} days until your {reason} deadline"
+    },
+    "countdownToday": "Your {reason} deadline is today",
+    "countdownPassed": "Your {reason} deadline has passed",
+    "copy": "Copy as text",
+    "copied": "Copied! Paste it wherever you need it.",
+    "copyFallback": "Copying isn't available here. Select the text below and copy it.",
+    "share": "Share",
+    "print": "Print / Save as PDF",
+    "addToCalendar": "Add to calendar",
+    "startOver": "Start over",
+    "icsSummary": "RecordRight: {reason} deadline",
+    "icsDescription": "Check your RecordRight fix plan steps before this deadline.",
+    "textHeader": "RecordRight report",
+    "textPlanHeader": "Fix plan",
+    "textAnchor": "reference record"
+  }
+}

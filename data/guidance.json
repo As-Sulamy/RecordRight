@@ -1,0 +1,153 @@
+{
+  "_comment": [
+    "Correction-route guidance (PRD FR-7). Hand-edited; no code change needed.",
+    "RULE: a field you have not checked against an official source stays null. The UI shows 'confirm this at the office or on the official website' for every null. Never fill a field with a guess.",
+    "When you verify a route, fill sourceUrl, lastVerifiedOn (YYYY-MM-DD) and verifiedBy together.",
+    "issuingBody is the authority that issues the record (general knowledge), not a specific office, fee or procedure.",
+    "dependsOn: a step that must come after another record type is fixed. The engine only uses an entry whose 'source' is filled in.",
+    "anchorPriority: which record is suggested as the anchor by default (first one the user entered wins). The user can always change it.",
+    "deadlineRelevance: which records to flag as most urgent for each deadline reason. This only changes emphasis and order, never what is shown as required. UNVERIFIED sample mapping - confirm before relying on it."
+  ],
+  "anchorPriority": [
+    "BIRTH_CERTIFICATE",
+    "SCHOOL_TESTIMONIAL",
+    "WAEC_NECO",
+    "NIN",
+    "PASSPORT",
+    "JAMB",
+    "UNIVERSITY_RECORD",
+    "BVN",
+    "OTHER"
+  ],
+  "routes": {
+    "BIRTH_CERTIFICATE": {
+      "issuingBody": "National Population Commission (NPC)",
+      "tier": "LEGAL_FOUNDATION",
+      "office": null,
+      "whatToBring": [],
+      "fee": null,
+      "timeline": null,
+      "officeNotes": null,
+      "sourceUrl": null,
+      "lastVerifiedOn": null,
+      "verifiedBy": null,
+      "dependsOn": []
+    },
+    "SCHOOL_TESTIMONIAL": {
+      "issuingBody": "The school that issued it",
+      "tier": "DOWNSTREAM",
+      "office": null,
+      "whatToBring": [],
+      "fee": null,
+      "timeline": null,
+      "officeNotes": null,
+      "sourceUrl": null,
+      "lastVerifiedOn": null,
+      "verifiedBy": null,
+      "dependsOn": []
+    },
+    "WAEC_NECO": {
+      "issuingBody": "WAEC or NECO",
+      "tier": "DOWNSTREAM",
+      "office": null,
+      "whatToBring": [],
+      "fee": null,
+      "timeline": null,
+      "officeNotes": null,
+      "sourceUrl": null,
+      "lastVerifiedOn": null,
+      "verifiedBy": null,
+      "dependsOn": []
+    },
+    "JAMB": {
+      "issuingBody": "Joint Admissions and Matriculation Board (JAMB)",
+      "tier": "DOWNSTREAM",
+      "office": null,
+      "whatToBring": [],
+      "fee": null,
+      "timeline": null,
+      "officeNotes": null,
+      "sourceUrl": null,
+      "lastVerifiedOn": null,
+      "verifiedBy": null,
+      "dependsOn": [
+        {
+          "docType": "NIN",
+          "source": "JAMB advisory that it cannot edit a candidate's name or date of birth because those details come from NIMC — 'JAMB Releases What to Avoid While Creating Profile For UTME, DE', Legit.ng, 2026 (Project Document §12). Add the article URL once confirmed."
+        }
+      ]
+    },
+    "NIN": {
+      "issuingBody": "National Identity Management Commission (NIMC)",
+      "tier": "PRIMARY_ANCHOR",
+      "office": null,
+      "whatToBring": [],
+      "fee": null,
+      "timeline": null,
+      "officeNotes": null,
+      "sourceUrl": null,
+      "lastVerifiedOn": null,
+      "verifiedBy": null,
+      "dependsOn": []
+    },
+    "BVN": {
+      "issuingBody": "Your bank",
+      "tier": "DOWNSTREAM",
+      "office": null,
+      "whatToBring": [],
+      "fee": null,
+      "timeline": null,
+      "officeNotes": null,
+      "sourceUrl": null,
+      "lastVerifiedOn": null,
+      "verifiedBy": null,
+      "dependsOn": []
+    },
+    "PASSPORT": {
+      "issuingBody": "Nigeria Immigration Service (NIS)",
+      "tier": "FINAL_DESTINATION",
+      "office": null,
+      "whatToBring": [],
+      "fee": null,
+      "timeline": null,
+      "officeNotes": null,
+      "sourceUrl": null,
+      "lastVerifiedOn": null,
+      "verifiedBy": null,
+      "dependsOn": []
+    },
+    "UNIVERSITY_RECORD": {
+      "issuingBody": "Your university or polytechnic registry",
+      "tier": "FINAL_DESTINATION",
+      "office": null,
+      "whatToBring": [],
+      "fee": null,
+      "timeline": null,
+      "officeNotes": null,
+      "sourceUrl": null,
+      "lastVerifiedOn": null,
+      "verifiedBy": null,
+      "dependsOn": []
+    },
+    "OTHER": {
+      "issuingBody": null,
+      "tier": "DOWNSTREAM",
+      "office": null,
+      "whatToBring": [],
+      "fee": null,
+      "timeline": null,
+      "officeNotes": null,
+      "sourceUrl": null,
+      "lastVerifiedOn": null,
+      "verifiedBy": null,
+      "dependsOn": []
+    }
+  },
+  "deadlineRelevance": {
+    "NYSC": ["WAEC_NECO", "JAMB", "UNIVERSITY_RECORD", "NIN"],
+    "SCHOLARSHIP": ["WAEC_NECO", "UNIVERSITY_RECORD", "PASSPORT", "NIN"],
+    "PASSPORT": ["PASSPORT", "NIN", "BIRTH_CERTIFICATE"],
+    "JOB": ["NIN", "BVN", "UNIVERSITY_RECORD"],
+    "OTHER": []
+  }
+}

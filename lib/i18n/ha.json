@@ -1,0 +1,212 @@
+{
+  "_meta": {
+    "language": "Hausa",
+    "status": "Draft written without a native speaker. Every string needs a native read before demo day; the ones below most of all. Uses the plural/polite 'ku' throughout so no sentence assumes the reader's gender.",
+    "reviewedBy": null,
+    "lowConfidence": {
+      "dayPlaceholder": "No common Hausa equivalent of DD/YYYY; the field label already says Rana / Shekara.",
+      "yearPlaceholder": "As dayPlaceholder.",
+      "languages.blurb": "Review that the descriptions of English, Yorùbá, and Hausa are natural and clear.",
+      "docTypes.SCHOOL_TESTIMONIAL": "\"Takardar Shaidar Makaranta\" for School Testimonial — check what people actually call it.",
+      "deadlineReasons.SCHOLARSHIP": "\"Tallafin karatu\" for scholarship.",
+      "report.compared": "Pair-count sentence (\"bibbiyu sau {pairs}\") — check it reads naturally.",
+      "plan.anchorTitle": "\"Babbar takarda\" (main document) for anchor record.",
+      "plan.tiers": "Plain descriptions of each document's role (earliest record, main ID, based on other records, usually updated last). Check they read naturally and don't sound like an order to follow.",
+      "reasons.DIACRITIC_IGNORED": "\"Alamomin lafazi\" for accent marks.",
+      "reasons.HYPHEN_AS_SPACE": "\"Alamar haɗi\" for hyphen, \"tazara\" for space.",
+      "reasons.TITLE_IGNORED": "\"Laƙabi\" for titles such as Mr or Alhaji.",
+      "status": "Badge words: YA DACE / A DUBA / BAI DACE BA.",
+      "issuers": "Agency names (Hukumar Ƙidaya, Hukumar Shige da Fice) — check they match what people call these offices; acronyms are kept.",
+      "plan.stepTitle": "Step titles avoid a possessive (\"Gyara {docType}\", \"Ainihin {docType}\") because the possessive ending changes with each document name — check they still read naturally."
+    }
+  },
+  "langCode": "ha",
+  "tagline": "Ku gyara shi kafin ya hana ku ci gaba.",
+  "disclaimer": "Wannan kayan aikin dubawa ne, ba shawarar hukuma ko ta shari'a ba. Ku tabbatar a ofishin da ya bayar da takardar.",
+  "header": {
+    "changeLanguage": "Canja harshe",
+    "startOver": "Sake farawa",
+    "back": "Koma baya",
+    "startOverPrompt": "A share komai a sake farawa?",
+    "keep": "A bar shi",
+    "clear": "A share"
+  },
+  "languages": {
+    "en": { "name": "English", "blurb": "Ku duba takardunku da Turanci mai sauƙi" },
+    "yo": { "name": "Yorùbá", "blurb": "Ku duba takardunku da harshen Yorùbá" },
+    "ha": { "name": "Hausa", "blurb": "Ku duba takardunku da harshen Hausa" },
+    "nup": { "name": "Nupe", "blurb": "Ku duba takardunku da harshen Nupe" },
+    "bba": { "name": "Baatonum (Bariba)", "blurb": "Ku duba takardunku da harshen Baatonum" },
+    "bus": { "name": "Bokobaru", "blurb": "Ku duba takardunku da harshen Bokobaru" },
+    "ful": { "name": "Fulfulde", "blurb": "Ku duba takardunku da harshen Fulfulde" }
+  },
+  "consent": {
+    "explainer": "Ku duba ko sunanku da ranar haihuwarku sun dace a duk takardunku, cikin ƙasa da minti 3. Ba za mu taɓa tambayar NIN, BVN ko wata lambar shaida ba.",
+    "privacyTitle": "Sirrinku yana nan a wayarku",
+    "privacyPoints": [
+      "Ba a buƙatar asusu ko rajista.",
+      "Ba a ajiye komai bayan kun rufe wannan shafin.",
+      "Wannan kayan aikin dubawa ne, ba shawarar hukuma ko ta shari'a ba."
+    ],
+    "agree": "Na fahimta kuma na yarda",
+    "continue": "Ci gaba"
+  },
+  "language": {
+    "title": "Zaɓi harshenku",
+    "hint": "Kuna iya canja harshe a kowane lokaci ta alamar duniya da ke sama."
+  },
+  "entry": {
+    "title": "Ƙara takardunku (2–8)",
+    "count": "{n} cikin 8",
+    "documentN": "Takarda ta {n}",
+    "docType": "Nau'in takarda",
+    "fullName": "Cikakken suna",
+    "fullNameHint": "Ku rubuta daidai yadda aka buga shi",
+    "nameHasDigits": "Suna ba ya ɗauke da lambobi. Kada ku saka lambar shaida a nan.",
+    "nameNoLetters": "Ku rubuta sunan da haruffa, daidai yadda aka buga shi.",
+    "dob": "Ranar haihuwa",
+    "day": "Rana",
+    "month": "Wata",
+    "year": "Shekara",
+    "dayPlaceholder": "rana",
+    "yearPlaceholder": "shekara",
+    "monthPlaceholder": "Wata",
+    "invalidDate": "Wannan ranar ba ta wanzu ba",
+    "remove": "Cire {label}",
+    "addAnother": "Ƙara wata takarda",
+    "deadlineToggle": "Don me ne wannan? (ba dole ba)",
+    "deadlineHelp": "Ku zaɓi abin da kuke shiryawa. Yana canja matakin da muke nunawa a matsayin mafi gaggawa.",
+    "deadlineDate": "Ranar ƙarshe (ba dole ba)",
+    "deadlineDateHelp": "Ku saka rana don ganin kwanakin da suka rage, ku kuma ajiye tunatarwa a kalanda.",
+    "invalidDeadline": "Wannan ranar ba ta yi daidai ba. Ku zaɓe ta daga kalanda, ko ku bar ta babu komai.",
+    "check": "Duba",
+    "needTwo": "Ku ƙara akalla takardu 2 masu cikakken suna da ranar haihuwa",
+    "finishDoc": "Ku kammala ko cire {label}"
+  },
+  "checking": "Muna duba takardunku…",
+  "error": {
+    "title": "Wani abu bai tafi daidai ba",
+    "body": "Ba a ajiye ko aika abin da kuka shigar ko'ina ba. Don Allah ku sake farawa.",
+    "retry": "Sake farawa"
+  },
+  "docTypes": {
+    "BIRTH_CERTIFICATE": "Takardar Shaidar Haihuwa",
+    "SCHOOL_TESTIMONIAL": "Takardar Shaidar Makaranta",
+    "WAEC_NECO": "WAEC / NECO",
+    "JAMB": "JAMB",
+    "NIN": "Takardar ko Katin NIN",
+    "BVN": "BVN",
+    "PASSPORT": "Fasfo",
+    "UNIVERSITY_RECORD": "Takardar Jami'a",
+    "OTHER": "Wata daban"
+  },
+  "issuers": {
+    "BIRTH_CERTIFICATE": "Hukumar Ƙidaya ta Ƙasa (NPC)",
+    "SCHOOL_TESTIMONIAL": "Makarantar da ta bayar da ita",
+    "WAEC_NECO": "WAEC ko NECO",
+    "JAMB": "Hukumar JAMB",
+    "NIN": "Hukumar NIMC",
+    "BVN": "Bankinku",
+    "PASSPORT": "Hukumar Shige da Fice ta Najeriya (NIS)",
+    "UNIVERSITY_RECORD": "Ofishin rajista na jami'arku ko kwalejin fasaha"
+  },
+  "deadlineReasons": {
+    "NYSC": "NYSC",
+    "SCHOLARSHIP": "Tallafin karatu",
+    "PASSPORT": "Fasfo",
+    "JOB": "Aiki",
+    "OTHER": "Wani daban"
+  },
+  "months": ["Janairu", "Fabrairu", "Maris", "Afrilu", "Mayu", "Yuni", "Yuli", "Agusta", "Satumba", "Oktoba", "Nuwamba", "Disamba"],
+  "status": { "MATCH": "YA DACE", "REVIEW": "A DUBA", "MISMATCH": "BAI DACE BA" },
+  "reasons": {
+    "EXACT_MATCH": "Sunayen sun dace daidai.",
+    "TITLE_IGNORED": "Sunayen sun dace idan an cire laƙabi kamar Mr ko Alhaji.",
+    "DIACRITIC_IGNORED": "Sunayen sun dace idan an cire alamomin lafazi.",
+    "HYPHEN_AS_SPACE": "Sunayen sun dace idan an ɗauki alamar haɗi (-) a matsayin tazara.",
+    "SPELLING_VARIANT": "Kamar rubutu iri-iri ne na suna ɗaya. Amma tsarin hukuma zai iya ƙin su.",
+    "NAME_ORDER_DIFFERENT": "Sunaye iri ɗaya ne, amma a jeri daban.",
+    "EXTRA_OR_MISSING_NAME": "Wata takarda tana da sunan da ɗayar ba ta da shi.",
+    "INITIAL_VS_FULL_NAME": "Wata takarda ta yi amfani da harafin farko inda ɗayar ke da cikakken suna.",
+    "ONE_LETTER_DIFFERENCE": "Sunayen sun bambanta da harafi ɗaya.",
+    "SPACING_VARIANT": "Haruffan iri ɗaya ne, amma tazarar da ke tsakaninsu ta bambanta.",
+    "DIFFERENT_SURNAME_OR_GIVEN_NAME": "Sunayen sun bambanta.",
+    "DOB_EXACT_MATCH": "Ranakun haihuwa sun dace.",
+    "DOB_DAY_MONTH_SWAPPED": "Kamar an musanya rana da watan haihuwa.",
+    "DOB_DIGIT_SWAP": "Kamar an musanya lambobi biyu a ranar haihuwa.",
+    "DOB_YEAR_DIFFERENT": "Shekarar haihuwa ta bambanta.",
+    "DOB_DAY_OR_MONTH_DIFFERENT": "Ranar ko watan haihuwa ya bambanta.",
+    "DOB_INVALID": "Wannan ranar ba ta wanzu ba."
+  },
+  "report": {
+    "title": "Rahotonku",
+    "compared": {
+      "one": "An kwatanta takardu bibbiyu sau {pairs} a cikin takardu {records}",
+      "other": "An kwatanta takardu bibbiyu sau {pairs} a cikin takardu {records}"
+    },
+    "summaryAgree": { "one": "{n} ya dace", "other": "{n} sun dace" },
+    "summaryReview": { "one": "{n} na buƙatar dubawa", "other": "{n} na buƙatar dubawa" },
+    "summaryMismatch": { "one": "{n} bai dace ba", "other": "{n} ba su dace ba" },
+    "summaryJoiner": ", ",
+    "summaryDetail": "Ku bi tsarin gyara don ganin takardar da za ku fara gyarawa.",
+    "bothMatch": "Suna da ranar haihuwa sun dace.",
+    "seeFixPlan": "Duba tsarin gyaranku",
+    "allClearTitle": "Sunanku da ranar haihuwarku sun dace",
+    "allClearBody": {
+      "one": "Takardun biyu sun dace a suna da ranar haihuwa. Ku ajiye takardun asali a kusa idan wani ofishi ya nemi ganinsu.",
+      "other": "Dukkan kwatance {pairs} sun dace a suna da ranar haihuwa. Ku ajiye takardun asali a kusa idan wani ofishi ya nemi ganinsu."
+    },
+    "checkAnotherDeadline": "Duba wata ranar ƙarshe",
+    "editDocuments": "Gyara takardu"
+  },
+  "plan": {
+    "title": "Tsarin gyaranku",
+    "suggestedOrder": "Jeri ne da muka ba da shawara — ku tabbatar a kowane ofishi.",
+    "anchorTitle": "Takardun kwatanta",
+    "anchorHelp": "Waɗannan takardun ne ake kwatanta da su, ba shaida ba ne cewa daidai ne.",
+    "change": "Canja",
+    "chooseAnchor": "Wace takarda ake kwatanta da ita?",
+    "nameReference": "Sunan da ake kwatanta da shi",
+    "dateReference": "Ranar haihuwa da ake kwatanta da ita",
+    "conflictNotice": "Takardunku ba su yarda da juna ba ta hanyoyi daban-daban. Ba za mu iya sanin wacce ce daidai ba — ku tabbatar a ofishin da ya bayar kafin ku canza komai.",
+    "assumedNotice": "Babu takardar da ta yarda da wata a kan {field}, don haka mun yi amfani da {docType} a matsayin farawa. Wannan zato ne — ku tabbatar da shi.",
+    "noSteps": "Babu takardar da ta bambanta da takardun kwatanta.",
+    "stepTitle": "Gyara {docType}",
+    "why": "Dalili",
+    "urgent": "Mafi gaggawa don {reason}",
+    "after": "Ku yi wannan bayan mataki na {steps}",
+    "whereToGo": "Inda za ku je",
+    "confirmOffice": "Ku tabbatar da ofishin da za ku je a shafin yanar gizonsu, ko ku tambayi masu bayar da takardar.",
+    "documentsToCarry": "Takardun da za ku ɗauka",
+    "carryAnchor": "Ainihin {docType} (takardar da ake kwatanta da ita)",
+    "carryRecord": "{docType} da za a gyara",
+    "confirmList": "Ku tambayi ofishin ko kuna buƙatar wani abu kuma.",
+    "feeTimeline": "Kuɗi da lokaci",
+    "confirmFee": "Ku tabbatar da kuɗin da tsawon lokacin a ofishin.",
+    "lastVerified": "An tabbatar a ƙarshe: {date}",
+    "tiers": {
+      "LEGAL_FOUNDATION": "Takarda mafi daɗewa",
+      "PRIMARY_ANCHOR": "Muhimmiyar takardar shaida",
+      "DOWNSTREAM": "Ta dogara da wasu takardu",
+      "FINAL_DESTINATION": "Akan sabunta ta a ƙarshe"
+    },
+    "countdownFuture": {
+      "one": "Saura kwana {days} kafin ranar ƙarshe ta {reason}",
+      "other": "Saura kwana {days} kafin ranar ƙarshe ta {reason}"
+    },
+    "countdownToday": "Yau ce ranar ƙarshe ta {reason}",
+    "countdownPassed": "Ranar ƙarshe ta {reason} ta wuce",
+    "copy": "Kwafa a matsayin rubutu",
+    "copied": "An kwafa! Ku liƙa shi duk inda kuke buƙata.",
+    "copyFallback": "Ba za a iya kwafa a nan ba. Ku zaɓi rubutun da ke ƙasa ku kwafa shi.",
+    "share": "Raba",
+    "print": "Buga / Ajiye a matsayin PDF",
+    "addToCalendar": "Saka a kalanda",
+    "startOver": "Sake farawa",
+    "icsSummary": "RecordRight: ranar ƙarshe ta {reason}",
+    "icsDescription": "Ku duba matakan tsarin gyaran RecordRight kafin wannan ranar.",
+    "textHeader": "Rahoton RecordRight",
+    "textPlanHeader": "Tsarin gyara",
+    "textAnchor": "takardar kwatanta"
+  }
+}

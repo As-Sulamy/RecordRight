@@ -1,0 +1,199 @@
+{
+  "_meta": {
+    "language": "Bokobaru",
+    "status": "Placeholder only: this file currently contains Fulfulde draft text, not a Bokobaru translation. Do not use as Bokobaru before fluent-speaker translation and review.",
+    "reviewedBy": null,
+    "lowConfidence": {
+      "*": "Replace every user-facing string with Bokobaru wording from a fluent speaker; this file is currently mislabeled placeholder content."
+    }
+  },
+  "langCode": "bus",
+  "tagline": "Bokobaru: fix ɗum hade ɗum block maa.",
+  "disclaimer": "Ɗum ko checking tool, e official or legal advice ba. Ƴeewto e office ɗo ɗerewol ngol iwri.",
+  "header": {
+    "changeLanguage": "Waylu ɗemngal",
+    "startOver": "Fuɗɗito",
+    "back": "Rutto",
+    "startOverPrompt": "Momtu huunde fof, kisa fuɗɗito?",
+    "keep": "Accu",
+    "clear": "Momtu"
+  },
+  "languages": {
+    "en": { "name": "English", "blurb": "Duba ɗerewe maa e English" },
+    "yo": { "name": "Yorùbá", "blurb": "Duba ɗerewe maa e Yorùbá" },
+    "ha": { "name": "Hausa", "blurb": "Duba ɗerewe maa e Hausa" },
+    "nup": { "name": "Nupe", "blurb": "Duba ɗerewe maa e Nupe" },
+    "bba": { "name": "Baatonum (Bariba)", "blurb": "Duba ɗerewe maa e Baatonum" },
+    "bus": { "name": "Bokobaru", "blurb": "Duba ɗerewe maa e Bokobaru" },
+    "ful": { "name": "Fulfulde", "blurb": "Duba ɗerewe maa e Fulfulde" }
+  },
+  "consent": {
+    "explainer": "Duba so innde maa e birth date nanndi e documents maa. Min naamataa NIN, BVN walla ID number.",
+    "privacyTitle": "Sirri maa e phone maa",
+    "privacyPoints": [
+      "Alaa account ko sign-up.",
+      "Huunde mooftitaaka caggal close tab.",
+      "Ɗum ko checking tool, wonaa official walla legal advice."
+    ],
+    "agree": "Mi faamii, mi jaɓii",
+    "continue": "Jokku"
+  },
+  "language": {
+    "title": "Suɓo ɗemngal maa",
+    "hint": "A waawi waylude ɗemngal kala sahaa e globe icon dow."
+  },
+  "entry": {
+    "title": "Ɓeydu documents maa (2–8)",
+    "count": "{n} cikin 8",
+    "documentN": "Dekte {n}",
+    "docType": "Nau'in ɗerewol",
+    "fullName": "Innde timmunde",
+    "fullNameHint": "Winndu no ɗum winndiraa e ɗerewol",
+    "nameHasDigits": "Inɗe alaa limooje. Hoto naatnu limngal ID ɗoo.",
+    "nameNoLetters": "Winndu innde nde e harfuuji, hono no ɗum winndiraa.",
+    "dob": "Ñalnde jibinannde",
+    "day": "Ñalnde",
+    "month": "Lewru",
+    "year": "Hitaande",
+    "dayPlaceholder": "Ñalnde",
+    "yearPlaceholder": "Hitaande",
+    "monthPlaceholder": "Lewru",
+    "invalidDate": "Ngoo ñalnde woodaani",
+    "remove": "Ittu {label}",
+    "addAnother": "Ɓeydu ɗerewol goɗngol",
+    "deadlineToggle": "Ko honɗun ɗum woni? (waasataa)",
+    "deadlineHelp": "Suɓo ko aɗa hebɓitii. Ɗum waylata feere nde min hollata ɓuri haawde.",
+    "deadlineDate": "Ñalnde timmitere (waasataa)",
+    "deadlineDateHelp": "Naatnu ñalnde ngam yiyde balɗe heddiiɗe e waɗde siftorde e kalender maa.",
+    "invalidDeadline": "Ngoo ñalnde moƴƴaani. Suɓo ɗum e kalender walla accu ɗum no ɓolii.",
+    "check": "Ƴeewto",
+    "needTwo": "Ɓeydu defte 2 walla ɓuri, ɗe jogii innde timmunde e ñalnde jibinannde",
+    "finishDoc": "Timmin walla ittu {label}"
+  },
+  "checking": "Min ƴeewtata defte maa…",
+  "error": {
+    "title": "Won huunde waɗii",
+    "body": "Huunde e ko naatnuɗaa mooftaaka walla neltiraaka. Fuɗɗito.",
+    "retry": "Fuɗɗito"
+  },
+  "docTypes": {
+    "BIRTH_CERTIFICATE": "Seedamfaagu jibinannde",
+    "SCHOOL_TESTIMONIAL": "Seedamfaagu lecole",
+    "WAEC_NECO": "WAEC / NECO",
+    "JAMB": "JAMB",
+    "NIN": "NIN slip walla kaard",
+    "BVN": "BVN",
+    "PASSPORT": "Paspoor",
+    "UNIVERSITY_RECORD": "Dekte Universite",
+    "OTHER": "Goɗɗum"
+  },
+  "issuers": {
+    "BIRTH_CERTIFICATE": "National Population Commission (NPC)",
+    "SCHOOL_TESTIMONIAL": "Lecole nde tabbitinii ɗum",
+    "WAEC_NECO": "WAEC walla NECO",
+    "JAMB": "Joint Admissions and Matriculation Board (JAMB)",
+    "NIN": "National Identity Management Commission (NIMC)",
+    "BVN": "Bank maa",
+    "PASSPORT": "Nigeria Immigration Service (NIS)",
+    "UNIVERSITY_RECORD": "Ofis registraar Universite maa walla politek"
+  },
+  "deadlineReasons": {
+    "NYSC": "NYSC",
+    "SCHOLARSHIP": "Ballal janngirde",
+    "PASSPORT": "Paspoor",
+    "JOB": "Golle",
+    "OTHER": "Goɗɗum"
+  },
+  "months": ["Sedu", "Colte", "Mbooy", "Seeɗto", "Duujal", "Korse", "Morso", "Juko", "Siilto", "Yarkomaa", "Jolal", "Bowte"],
+  "status": { "MATCH": "NANNDI", "REVIEW": "ƳEWTIR", "MISMATCH": "NANNDATAA" },
+  "reasons": {
+    "EXACT_MATCH": "Inɗe ɗee nanndi no feewi.",
+    "TITLE_IGNORED": "Inɗe ɗee nanndi so wayɓe hono Mr walla Alhaji ittitaa.",
+    "DIACRITIC_IGNORED": "Inɗe ɗee nanndi so maande ɗee ittitaa.",
+    "HYPHEN_AS_SPACE": "Inɗe ɗee nanndi so dash ɗee ɗaɓɓitaama hono hakkunde.",
+    "SPELLING_VARIANT": "Ɗum ena wayi hono winnditagol feere innde wootere. Laamu ena waawi jaɓaade ɗum.",
+    "NAME_ORDER_DIFFERENT": "Inɗe ɗee fof ena nanndi, kono ɗe njogii leƴƴi feere.",
+    "EXTRA_OR_MISSING_NAME": "Dekte gooto ena jogii innde nde ɗerewol goɗngol alaa.",
+    "INITIAL_VS_FULL_NAME": "Dekte gooto huutori harfi fuɗɗorde, goɗɗo huutori innde timmunde.",
+    "ONE_LETTER_DIFFERENCE": "Inɗe ɗee ena ceerti e harfi gooto.",
+    "SPACING_VARIANT": "Inɗe ɗee ena jogii harfuuji nanndi kono hakkunde maa ceerti.",
+    "DIFFERENT_SURNAME_OR_GIVEN_NAME": "Inɗe ɗee ceerti.",
+    "DOB_EXACT_MATCH": "Ñalɗe jibinannde ɗee nanndi.",
+    "DOB_DAY_MONTH_SWAPPED": "Ɗum ena wayi hono ñalnde e lewru jibinannde ɗee waylaama nokku.",
+    "DOB_DIGIT_SWAP": "Ɗum ena wayi hono limooje ɗiɗi e ñalnde jibinannde waylaama nokku.",
+    "DOB_YEAR_DIFFERENT": "Hitaande jibinannde nde ceerti.",
+    "DOB_DAY_OR_MONTH_DIFFERENT": "Ñalnde walla lewru jibinannde nde ceerti.",
+    "DOB_INVALID": "Ngoo ñalnde woodaani."
+  },
+  "report": {
+    "title": "Jaŋtol maa",
+    "compared": {
+      "one": "{pairs} jokkondiral ɗerewol e {records} defte",
+      "other": "{pairs} jokkondire ɗerewol e {records} defte"
+    },
+    "summaryAgree": { "one": "{n} nanndi", "other": "{n} nanndi" },
+    "summaryReview": { "one": "{n} ena foti ƴeewteede", "other": "{n} ena poti ƴeewteede" },
+    "summaryMismatch": { "one": "{n} nanndataa", "other": "{n} nanndataa" },
+    "summaryJoiner": ", ",
+    "summaryDetail": "Ɓeydoto e feere moƴƴingol ngam yiyde ɗerewol ɗo fuɗɗata.",
+    "bothMatch": "Innde e ñalnde jibinannde nanndi.",
+    "seeFixPlan": "Yiy feere moƴƴingol maa",
+    "allClearTitle": "Inɗe maa e ñalɗe jibinannde nanndi",
+    "allClearBody": {
+      "one": "Defte ɗiɗi ɗee nanndi e innde e ñalnde jibinannde. Mooftu asliiji maa ngam so ofis ena yiɗi yiyde ɗi.",
+      "other": "Jokkondire {pairs} fof nanndi e innde e ñalnde jibinannde. Mooftu asliiji maa ngam so ofis ena yiɗi yiyde ɗi."
+    },
+    "checkAnotherDeadline": "Ƴeewto ñalnde timmitere goɗnde",
+    "editDocuments": "Taƴto defte"
+  },
+  "plan": {
+    "title": "Feere moƴƴingol maa",
+    "suggestedOrder": "Leƴƴi ɗi cuɓaa — ƴeewto e ofis kala.",
+    "anchorTitle": "Defte nanndinirte",
+    "anchorHelp": "Ko ɗeɓe defte nanndinirte, wonaa seede ko goonga.",
+    "change": "Waylu",
+    "chooseAnchor": "Hol ɗerewol nanndinirte?",
+    "nameReference": "Innde nanndinirte ndee",
+    "dateReference": "Ɗeewol jibinannde nanndinirte ngol",
+    "conflictNotice": "Defte maa nanndaaka e laawol ceertuɗo. Min anndaa ko goonga — ƴeewto to biro ngol yaltini ɗe ko adii fof.",
+    "assumedNotice": "Alaa defte nannditiiɗe e {field}, min kuutorii {docType}. Ko miijo tan — tabitin.",
+    "noSteps": "Alaa ɗerewol ceerti e defte nanndinirte.",
+    "stepTitle": "Moƴƴin {docType} maa",
+    "why": "Ko waɗi",
+    "urgent": "Ɓuri haawde ngam {reason}",
+    "after": "Waɗ ɗum caggal feere {steps}",
+    "whereToGo": "Hol ɗo yahata",
+    "confirmOffice": "Ƴeewto e lowre laamu walla naamnu neɗɗo neldi ɗerewol ngol ngam anndude ofis.",
+    "documentsToCarry": "Defte ɗe njahdata",
+    "carryAnchor": "{docType} asli maa (ɗerewol nanndinirte)",
+    "carryRecord": "{docType} maa",
+    "confirmList": "Naamnu ofis so aɗa sokli huunde goɗnde.",
+    "feeTimeline": "Njuɓɓdi e waktu",
+    "confirmFee": "Ƴeewto njuɓɓdi e waktu e ofis.",
+    "lastVerified": "Ɗum ƴeewtaama sakket: {date}",
+    "tiers": {
+      "LEGAL_FOUNDATION": "Dekte ɓurnde ɓooyde",
+      "PRIMARY_ANCHOR": "Dekte ID mawnde",
+      "DOWNSTREAM": "Defte goɗɗe ɗi njippii e ɗum",
+      "FINAL_DESTINATION": "Ɗum ena hesɗitinaa caggal"
+    },
+    "countdownFuture": {
+      "one": "{days} ñalnde haa ñalnde timmitere {reason}",
+      "other": "{days} balɗe haa ñalnde timmitere {reason}"
+    },
+    "countdownToday": "Hannde ko ñalnde timmitere {reason}",
+    "countdownPassed": "Ñalnde timmitere {reason} yaaɓii",
+    "copy": "Natto hono binndi",
+    "copied": "Nattaama! Ɗum waawi peƴeede ɗo a yiɗi.",
+    "copyFallback": "Nattugol waawaa ɗoo. Suɓo binndi ɗi les ɗoo kisa natto.",
+    "share": "Lollin",
+    "print": "Toppito / Mooftu hono PDF",
+    "addToCalendar": "Ɓeydu e kalender",
+    "startOver": "Fuɗɗito",
+    "icsSummary": "RecordRight: ñalnde timmitere {reason}",
+    "icsDescription": "Ƴeewto feere moƴƴingol RecordRight maa hade ñalnde ndee.",
+    "textHeader": "Jaŋtol RecordRight",
+    "textPlanHeader": "Feere moƴƴingol",
+    "textAnchor": "ɗerewol nanndinirte"
+  }
+}

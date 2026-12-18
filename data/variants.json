@@ -1,0 +1,11 @@
+{
+  "_comment": "Each group is a list of spellings treated as variants of the same name (status REVIEW, never MATCH). Edit by hand; case and diacritics don't matter here. Seeded from PRD §8.",
+  "groups": [
+    ["Muhammad", "Mohammed", "Mohammad", "Muhammed", "Mohamed"],
+    ["Abubakar", "Abubakr"],
+    ["Ibrahim", "Ibraheem"],
+    ["Sulaiman", "Suleiman"],
+    ["Yusuf", "Yusuph"],
+    ["Aminat", "Aminah", "Amina"]
+  ]
+}
