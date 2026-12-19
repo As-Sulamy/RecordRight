@@ -27,6 +27,23 @@
     "bus": { "name": "Bokobaru", "blurb": "Duba ɗerewe maa e Bokobaru" },
     "ful": { "name": "Fulfulde", "blurb": "Duba ɗerewe maa e Fulfulde" }
   },
+  "landing": {
+    "startCheck": "Ƴeewto",
+    "title": "Yiyto ceertital ɗerewol hade ɗum haɗde ma.",
+    "description": "Ƴeewto so innde maa e ñalnde jibinannde maa nanndi e defte laamu Naijeriya nder 3 minuta.",
+    "freeOffline": "Kaɗaaka · Nanndi no intanet alaa · English, Yorùbá & Hausa",
+    "howItWorks": "No ɗum huɓɓirta",
+    "step1Title": "Naatnu defte 2 to 8",
+    "step1Body": "Winndu innde maa e ñalnde jibinannde hono no winndiraa. Min naamataa NIN, BVN walla limngal ID.",
+    "step2Title": "Yiy ko nanndi e ko ceerti",
+    "step2Body": "Heɓ jaŋtol ko nanndi e ko ceerti ɗiɗi-ɗiɗi.",
+    "step3Title": "Rewto feere moƴƴingol",
+    "step3Body": "Anndu office ɓaɗɗo, defte ɗe njahata, e moƴƴin ɗum.",
+    "documentsTitle": "Defte ɗe mbaawɗaa ƴeewde",
+    "privateTitle": "Sirr maa ko huunde",
+    "privateBody": "Ƴeewtagol fof ena yahra e telefon maa, kadi intanet alaa. Alaa accaunt walla mbooftaango.",
+    "disclaimer": "RecordRight ko tool ƴeewtagol, wonaa humpito laamu walla hukum."
+  },
   "consent": {
     "explainer": "Duba so innde maa e birth date nanndi e documents maa. Min naamataa NIN, BVN walla ID number.",
     "privacyTitle": "Sirri maa e phone maa",

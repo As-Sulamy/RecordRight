@@ -27,6 +27,23 @@
     "bus": { "name": "Bokobaru", "blurb": "Ènɛ̀ Bokobaru è check." },
     "ful": { "name": "Fulfulde", "blurb": "Ènɛ̀ Fulfulde è check." }
   },
+  "landing": {
+    "startCheck": "Bẹ́rẹ̀ a yẹ̀wò",
+    "title": "Gịn document mismatch kafin a dán àla.",
+    "description": "Yẹ̀wò sì orúkọ àti ọjọ́ ìbí rè bá wọ́lú official Nigerian documents to mun a 3 minutes.",
+    "freeOffline": "Free · O yiwò offline · English, Yorùbá & Hausa",
+    "howItWorks": "Bí o shí n wà",
+    "step1Title": "Fún document 2 sí 8",
+    "step1Body": "Tọ̀ orúkọ àti ọjọ́ ìbí gẹ́gẹ́ bí a ṣe kọ̀ wọ́n. A kì í béèrè NIN, BVN tàbí ID number.",
+    "step2Title": "Wo èyí tó yá àti èyí tó yàtọ̀",
+    "step2Body": "Gba report tó kedere ní pairs, match, review àti mismatch.",
+    "step3Title": "Tẹ̀lé fix plan step-by-step",
+    "step3Body": "Mọ office tí o lè lọ, àwọn document tí o lè mú, àti save checklist.",
+    "documentsTitle": "Documents tí o lè yẹ̀wò",
+    "privateTitle": "Aṣírí nipasẹ design",
+    "privateBody": "Checks ń run lórí phone rè, kódà tí data kò sí. Kò sí account, upload tàbí storage.",
+    "disclaimer": "RecordRight jẹ́ independent checking tool, kì í ṣe official tàbí legal advice."
+  },
   "consent": {
     "explainer": "Ènɛ̀ á ènɛ̀ nɛ̀ è yìnɛ̀ kó birth date è báá è document bàá. NIN, BVN kó ID number á báá.",
     "privacyTitle": "Privacy è phone ènɛ̀",

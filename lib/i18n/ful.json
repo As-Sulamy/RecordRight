@@ -27,6 +27,23 @@
     "bus": { "name": "Bokobaru", "blurb": "Ƴeewto defte maa e Bokobaru" },
     "ful": { "name": "Fulfulde", "blurb": "Ƴeewto defte maa e Fulfulde" }
   },
+  "landing": {
+    "startCheck": "Fuɗɗu ƴeewtagol",
+    "title": "Yiy ceertital defte hade ɗum haɗde ma.",
+    "description": "Ƴeewto so innde maa e ñalnde jibinannde maa nanndi e defte laamu Naajiriya nder 3 minuta—hade NYSC, paspoor, ballal janngirde walla ƴeewtagol gollal.",
+    "freeOffline": "Yoɓetaake · Ena huuwata haa intanet alaa · English, Yorùbá & Hausa",
+    "howItWorks": "No ɗum huɓɓirta",
+    "step1Title": "Naatnu defte 2 haa 8",
+    "step1Body": "Winndu innde maa timmunde e ñalnde jibinannde hono no winndiraa. Min naamataa NIN, BVN walla limngal ID.",
+    "step2Title": "Yiy ko nanndi e ko ceerti",
+    "step2Body": "Heɓ jaŋtol toɗɗorde ko nanndi, ko foti ƴeewteede, e ko ceerti.",
+    "step3Title": "Rewto feere moƴƴingol",
+    "step3Body": "Anndu office ɓaɗɗo, defte ɗe njahata, e moƴƴin walla nattin list maa.",
+    "documentsTitle": "Defte ɗe mbaawɗaa ƴeewde",
+    "privateTitle": "Sirr maa ko huunde",
+    "privateBody": "Ƴeewtagol fof ena yahra e telefon maa—kadi intanet alaa. Alaa account, upload, walla huunde mooftaaɗe.",
+    "disclaimer": "RecordRight ko allal ƴeewtagol, wonaa humpito laamu walla hukum."
+  },
   "consent": {
     "explainer": "Ƴeewto so innde maa e ñalnde jibinannde maa nanndi e defte maa. Min naamataa NIN, BVN walla limngal ID.",
     "privacyTitle": "Sirr maa heddii e telefoon maa",

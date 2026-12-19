@@ -42,6 +42,23 @@
     "bus": { "name": "Bokobaru", "blurb": "Ṣàyẹ̀wò àwọn ìwé rẹ ní èdè Bokobaru" },
     "ful": { "name": "Fulfulde", "blurb": "Ṣàyẹ̀wò àwọn ìwé rẹ ní èdè Fulfulde" }
   },
+  "landing": {
+    "startCheck": "Bẹ̀rẹ̀ àyẹ̀wò",
+    "title": "Mọ àwọn àìbáṣiṣẹ̀ ìwé kí wọn tó dín ọ̀rọ̀ rẹ dà.",
+    "description": "Ṣàyẹ̀wò bóyá orúkọ àti ọjọ́ ìbí rẹ bá ra mu nínú àwọn ìwé Nàìjíríà rẹ láàrin ìṣẹ́jú mẹ́ta—kí NYSC, pásípɔ́ọ̀tì, ẹ̀bùn ìkẹ́kọ̀ọ́, tàbí ìyẹ̀wò iṣẹ́ tó dé.",
+    "freeOffline": "Ọ̀fẹ́ · Ó ń ṣiṣẹ́ tí ko sí íntánẹ́ẹ̀tì · Gẹ̀ẹ́sì, Yorùbá & Hausa",
+    "howItWorks": "Bí ó ṣe ń ṣiṣẹ́",
+    "step1Title": "Fi ìwé 2 sí 8 kun",
+    "step1Body": "Kọ orúkọ kíkún àti ọjọ́ ìbí rẹ gẹ́gẹ́ bí ó ṣe wà. A kì í béèrè NIN, BVN, tàbí nọ́mbà ìdánimọ̀.",
+    "step2Title": "Wo ohun tó bá ra mu àti ohun tó kò",
+    "step2Body": "Gba ìròyìn tó kedere ní ìparapọ̀ ìwé, tí ó fi ìbámu, àwọn ìdáàbò náà, àti àwọn àìbáṣiṣẹ̀ hàn.",
+    "step3Title": "Tẹ̀lé ètò àtúnṣe ní ìgbésẹ̀",
+    "step3Body": "Mọ ọ́fíìsì tí o máa kọ́kọ́ lọ, àwọn ìwé tí o máa mú, kí o sì fi àtòjọ pamọ́ tàbí ṣe ẹ̀dà rẹ.",
+    "documentsTitle": "Àwọn ìwé tí o lè ṣàyẹ̀wò",
+    "privateTitle": "Àṣírí ní títò ẹ̀wẹ̀",
+    "privateBody": "Àyẹ̀wò gbogbo rẹ ń ṣiṣẹ́ lórí fóònù rẹ—kódà tí ko sí dátà. Kò sí àkáàntì, ìgbàsílẹ̀, àti kò sí ohun tí a tọ́jú lẹ́yìn tí ojú-ewé bá ti pari.",
+    "disclaimer": "RecordRight jẹ́ irinṣẹ́ àyẹ̀wò aládàáṣiṣẹ́, kì í ṣe ìmọ̀ràn ìjọba tàbí ti òfin."
+  },
   "consent": {
     "explainer": "Ṣàyẹ̀wò bóyá orúkọ àti ọjọ́ ìbí rẹ bára mu nínú gbogbo ìwé rẹ, láàrin ìṣẹ́jú mẹ́ta. A kì í béèrè NIN, BVN rẹ tàbí nọ́ńbà ìdánimọ̀ kankan.",
     "privacyTitle": "Àṣírí rẹ wà lórí fóònù rẹ",

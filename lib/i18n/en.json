@@ -25,6 +25,23 @@
     "bus": { "name": "Bokobaru", "blurb": "Check your records in Bokobaru" },
     "ful": { "name": "Fulfulde", "blurb": "Check your records in Fulfulde" }
   },
+  "landing": {
+    "startCheck": "Start check",
+    "title": "Catch document mismatches before they block you.",
+    "description": "Check if your name and date of birth match across your Nigerian official records in under 3 minutes—before NYSC, passport, scholarship, or job screening.",
+    "freeOffline": "Free · Works offline · English, Yorùbá & Hausa",
+    "howItWorks": "How it works",
+    "step1Title": "Enter 2 to 8 documents",
+    "step1Body": "Type your full name and date of birth exactly as printed. We never ask for your NIN, BVN, or ID numbers.",
+    "step2Title": "See what agrees and what doesn't",
+    "step2Body": "Get a clear, pair-by-pair report showing exact matches, name-order differences to review, and mismatches.",
+    "step3Title": "Follow a step-by-step fix plan",
+    "step3Body": "Know which office to visit first, what documents to carry, and save or copy your checklist for later.",
+    "documentsTitle": "Documents you can check",
+    "privateTitle": "Private by design",
+    "privateBody": "All checks run right on your phone—even without data. No accounts, no uploads, and nothing is stored once you close the tab.",
+    "disclaimer": "RecordRight is an independent checking tool, not official or legal advice."
+  },
   "consent": {
     "explainer": "Check if your name and date of birth match across your documents, in under 3 minutes. We never ask for your NIN, BVN or any ID number.",
     "privacyTitle": "Your privacy stays on your phone",

@@ -22,6 +22,7 @@ export function compile(d: Dictionary) {
     header: d.header,
     languages: d.languages,
     consent: d.consent,
+    landing: d.landing,
     language: d.language,
     entry: {
       ...d.entry,

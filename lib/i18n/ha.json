@@ -40,6 +40,23 @@
     "bus": { "name": "Bokobaru", "blurb": "Ku duba takardunku da harshen Bokobaru" },
     "ful": { "name": "Fulfulde", "blurb": "Ku duba takardunku da harshen Fulfulde" }
   },
+  "landing": {
+    "startCheck": "Fara dubawa",
+    "title": "Ku gano bambancin takardu kafin ya hana ku ci gaba.",
+    "description": "Ku duba ko sunanku da ranar haihuwarku sun dace a takardun Najeriya cikin minti 3—kafin NYSC, fasfo, tallafin karatu, ko duban aiki.",
+    "freeOffline": "Kyauta · Yana aiki ba tare da intanet ba · Turanci, Yorùbá & Hausa",
+    "howItWorks": "Yadda yake aiki",
+    "step1Title": "Ku shigar da takardu 2 zuwa 8",
+    "step1Body": "Ku rubuta cikakken suna da ranar haihuwarku kamar yadda aka buga su. Ba za mu tambayi NIN, BVN ko wata lambar shaida ba.",
+    "step2Title": "Duba abin da ya dace da abin da bai dace ba",
+    "step2Body": "Ku sami rahoto mai bayyanawa tsakanin kowace takarda, tare da daidaito, bambancin jerin suna da matsalolin da suke buƙatar dubawa.",
+    "step3Title": "Ku bi tsarin gyara mataki-mataki",
+    "step3Body": "Ku san ofishin da za ku fara, takardun da za ku ɗauka, ku kuma ajiye ko kwafa jerin ayyukanku.",
+    "documentsTitle": "Takardun da za ku iya dubawa",
+    "privateTitle": "Keɓantawa ta farko",
+    "privateBody": "Duk duba yana faruwa a wayarku—ko ba tare da intanet ba. Babu asusu, lodawa, ko ajiye bayan kun rufe shafin.",
+    "disclaimer": "RecordRight kayan dubawa ne mai zaman kansa, ba shawarar hukuma ko shari'a ba."
+  },
   "consent": {
     "explainer": "Ku duba ko sunanku da ranar haihuwarku sun dace a duk takardunku, cikin ƙasa da minti 3. Ba za mu taɓa tambayar NIN, BVN ko wata lambar shaida ba.",
     "privacyTitle": "Sirrinku yana nan a wayarku",

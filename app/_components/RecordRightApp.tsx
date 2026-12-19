@@ -16,6 +16,7 @@ import { getStrings, type Strings } from "@/lib/i18n";
 import { buildAnalyticsEvent, sendAnalyticsEvent, toPairOutcomes } from "@/lib/analytics/event";
 import { groupPairs, isValidIsoDate, reportToText } from "@/lib/report";
 import { ConsentScreen } from "./ConsentScreen";
+import { LandingScreen } from "./LandingScreen";
 import { newDraft, toEntry, type DraftDoc } from "@/lib/draft";
 import { EntryScreen } from "./EntryScreen";
 import { FixPlanScreen } from "./FixPlanScreen";
@@ -26,12 +27,12 @@ import { IconButton } from "./ui";
 const guidance = guidanceJson as unknown as GuidanceData;
 const CHECKING_MS = 600; // long enough to avoid a jarring flash, short enough to feel instant
 
-type Screen = "language" | "consent" | "entry" | "checking" | "report" | "plan";
+type Screen = "landing" | "consent" | "language" | "entry" | "checking" | "report" | "plan";
 
 const freshDrafts = () => [newDraft([])];
 
 export default function RecordRightApp() {
-  const [screen, setScreen] = useState<Screen>("consent");
+  const [screen, setScreen] = useState<Screen>("landing");
   const [lang, setLang] = useState<Language>("en");
   const [drafts, setDrafts] = useState<DraftDoc[]>(freshDrafts);
   const [deadlineReason, setDeadlineReason] = useState<DeadlineReason | null>(null);
@@ -100,7 +101,7 @@ export default function RecordRightApp() {
     setReferenceChoice({});
     setConfirmingReset(false);
     setLangMenu(false);
-    setScreen("language");
+    setScreen("landing");
   };
 
   const askStartOver = () => {
@@ -110,10 +111,12 @@ export default function RecordRightApp() {
   };
 
   const back =
-    screen === "consent"
+    screen === "landing"
       ? null
-      : screen === "language"
-        ? () => setScreen("consent")
+      : screen === "consent"
+        ? () => setScreen("landing")
+        : screen === "language"
+          ? () => setScreen("consent")
         : screen === "report"
           ? () => setScreen("entry")
           : screen === "plan"
@@ -123,22 +126,24 @@ export default function RecordRightApp() {
   return (
     // lang follows the dictionary actually shown, so a screen reader never reads English in a Yorùbá voice.
     <div lang={s.langCode} className="mx-auto flex min-h-dvh w-full max-w-[480px] flex-col px-4">
-      <Header
-        s={s}
-        lang={lang}
-        showControls={screen !== "language" && screen !== "consent"}
-        onBack={back}
-        langMenu={langMenu}
-        setLangMenu={(open) => {
-          setLangMenu(open);
-          if (open) setConfirmingReset(false);
-        }}
-        onPickLang={(l) => {
-          setLang(l);
-          setLangMenu(false);
-        }}
-        onStartOver={askStartOver}
-      />
+      {screen !== "landing" && (
+        <Header
+          s={s}
+          lang={lang}
+          showControls={screen !== "language" && screen !== "consent"}
+          onBack={back}
+          langMenu={langMenu}
+          setLangMenu={(open) => {
+            setLangMenu(open);
+            if (open) setConfirmingReset(false);
+          }}
+          onPickLang={(l) => {
+            setLang(l);
+            setLangMenu(false);
+          }}
+          onStartOver={askStartOver}
+        />
+      )}
 
       {confirmingReset && (
         <div
@@ -179,6 +184,7 @@ export default function RecordRightApp() {
           }}
         />
       )}
+      {screen === "landing" && <LandingScreen s={s} onStart={() => setScreen("consent")} />}
       {screen === "consent" && <ConsentScreen s={s} onContinue={() => setScreen("language")} />}
       {screen === "entry" && (
         <EntryScreen
