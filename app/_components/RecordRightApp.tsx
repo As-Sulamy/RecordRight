@@ -26,13 +26,12 @@ import { IconButton } from "./ui";
 const guidance = guidanceJson as unknown as GuidanceData;
 const CHECKING_MS = 600; // long enough to avoid a jarring flash, short enough to feel instant
 
-// Language comes first so the consent text is shown in a language the user can read.
 type Screen = "language" | "consent" | "entry" | "checking" | "report" | "plan";
 
 const freshDrafts = () => [newDraft([])];
 
 export default function RecordRightApp() {
-  const [screen, setScreen] = useState<Screen>("language");
+  const [screen, setScreen] = useState<Screen>("consent");
   const [lang, setLang] = useState<Language>("en");
   const [drafts, setDrafts] = useState<DraftDoc[]>(freshDrafts);
   const [deadlineReason, setDeadlineReason] = useState<DeadlineReason | null>(null);
@@ -112,12 +111,14 @@ export default function RecordRightApp() {
 
   const back =
     screen === "consent"
-      ? () => setScreen("language")
-      : screen === "report"
-        ? () => setScreen("entry")
-        : screen === "plan"
-          ? () => setScreen("report")
-          : null;
+      ? null
+      : screen === "language"
+        ? () => setScreen("consent")
+        : screen === "report"
+          ? () => setScreen("entry")
+          : screen === "plan"
+            ? () => setScreen("report")
+            : null;
 
   return (
     // lang follows the dictionary actually shown, so a screen reader never reads English in a Yorùbá voice.
@@ -174,11 +175,11 @@ export default function RecordRightApp() {
           current={lang}
           onPick={(l) => {
             setLang(l);
-            setScreen("consent");
+            setScreen("entry");
           }}
         />
       )}
-      {screen === "consent" && <ConsentScreen s={s} onContinue={() => setScreen("entry")} />}
+      {screen === "consent" && <ConsentScreen s={s} onContinue={() => setScreen("language")} />}
       {screen === "entry" && (
         <EntryScreen
           s={s}
